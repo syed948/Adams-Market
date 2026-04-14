@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Adams Market</title>
+  <meta name="description" content="Get in touch with Adams Market or find us on the map. Call, email, or stop by — we're always happy to help." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🛒</div>
+          <div class="logo-text">
+            Adams Market
+            <span>Neighborhood Store</span>
+          </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Products</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <div class="open-badge">
+          <span class="dot"></span>
+          Open Now
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span style="color:rgba(255,255,255,.7);">Contact</span>
+      </div>
+      <h1>Come Find Us</h1>
+      <p>We're easy to reach — in person, by phone, or by email. Drop us a line or just stop by!</p>
+    </div>
+  </section>
+
+  <!-- ── CONTACT SECTION ── -->
+  <section class="section-pad" style="background:var(--white);">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Left: Info -->
+        <div class="contact-info">
+          <span class="section-label">Get In Touch</span>
+          <h2>We're Always Nearby</h2>
+          <p>Whether you have a question, a suggestion, or you just want to know if we carry something specific — we'd love to hear from you.</p>
+
+          <div class="info-block">
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div>
+                <h4>Address</h4>
+                <p>3811 Reynolda Rd<br>Winston-Salem, NC 27106</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+13365550142" style="color:var(--green-mid);font-weight:600;">(336) 555-0142</a></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📧</div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:hello@adamsmarket.com" style="color:var(--green-mid);font-weight:600;">hello@adamsmarket.com</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="hours-card">
+            <h3>🕐 Store Hours</h3>
+            <table class="hours-table">
+              <tbody>
+                <tr>
+                  <td>Monday</td>
+                  <td>7:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Tuesday</td>
+                  <td>7:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Wednesday</td>
+                  <td>7:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Thursday</td>
+                  <td>7:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Friday</td>
+                  <td>7:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Saturday</td>
+                  <td>8:00 AM – 10:00 PM</td>
+                </tr>
+                <tr>
+                  <td>Sunday</td>
+                  <td>9:00 AM – 8:00 PM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form-wrap">
+          <h3>Send Us a Message</h3>
+          <p>Have a question or feedback? Fill out the form below and we'll get back to you as soon as possible.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="e.g. Marcus" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="e.g. Johnson" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number (Optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="(336) 555-0000" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic...</option>
+                <option value="product">Product Availability</option>
+                <option value="hours">Store Hours</option>
+                <option value="feedback">General Feedback</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-green" style="width:100%;justify-content:center;">
+              ✉️ Send Message
+            </button>
+          </form>
+
+          <!-- Success Message (hidden by default) -->
+          <div id="formSuccess" style="display:none;margin-top:1.5rem;background:#d4edda;border-radius:var(--radius-sm);padding:1.25rem;text-align:center;">
+            <div style="font-size:1.5rem;margin-bottom:.5rem;">✅</div>
+            <strong style="color:#155724;display:block;margin-bottom:.25rem;">Message Sent!</strong>
+            <p style="color:#155724;font-size:.88rem;margin:0;">Thanks for reaching out. We'll get back to you soon!</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MAP SECTION ── -->
+  <section class="map-section">
+    <div class="container">
+      <h2>Find Us on the Map</h2>
+      <p>We're conveniently located on Reynolda Road in Winston-Salem, NC — easy to spot, easy to park.</p>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3231.5!2d-80.1961977!3d36.1367615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8853ac0e7f423117%3A0xa3c22084c17d04d3!2sAdams+Market!5e0!3m2!1sen!2sus!4v1700000000000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Adams Market location on Google Maps">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA BANNER ── -->
+  <section class="cta-banner text-center">
+    <div class="container">
+      <h2>We're Open — Come On In!</h2>
+      <p>No need to call ahead. Just swing by and we'll take care of you. That's what neighborhood stores are for.</p>
+      <a href="tel:+13365550142" class="btn btn-primary">📞 Call Us Now</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-text">🛒 Adams Market</div>
+          <p>Your friendly neighborhood convenience store — stocked, affordable, and always nearby. Serving our community with a smile for over 15 years.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+13365550142">(336) 555-0142</a></li>
+            <li><a href="mailto:hello@adamsmarket.com">hello@adamsmarket.com</a></li>
+            <li><a href="contact.html">Get Directions</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-hours">
+          <h4>Store Hours</h4>
+          <div class="fh-row"><span>Mon – Fri</span><span class="fh-time">7am – 10pm</span></div>
+          <div class="fh-row"><span>Saturday</span><span class="fh-time">8am – 10pm</span></div>
+          <div class="fh-row"><span>Sunday</span><span class="fh-time">9am – 8pm</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Adams Market. All rights reserved.</span>
+        <span>Made with ❤️ for our neighborhood</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+
+    // Contact form — simple client-side feedback
+    const form    = document.getElementById('contactForm');
+    const success = document.getElementById('formSuccess');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Basic validation
+      const name = document.getElementById('firstName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg   = document.getElementById('message').value.trim();
+
+      if (!name || !email || !msg) {
+        alert('Please fill in your name, email, and message before sending.');
+        return;
+      }
+      // Simulate submission
+      form.style.display = 'none';
+      success.style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>
